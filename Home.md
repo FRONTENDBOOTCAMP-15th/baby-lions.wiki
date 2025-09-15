@@ -1,1 +1,3 @@
-Welcome to the baby-lions wiki!
+Babylion프로젝트의 wiki페이지에 오신걸 환영합니다 🤗
+
+ 기록을 남기는 공간입니다 :)
